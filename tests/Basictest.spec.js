@@ -1,5 +1,5 @@
 const {test, expect} = require('@playwright/test');
-
+const {devices} = require('@playwright/test');
 test('browser context test', async ({browser}) => 
 {
 const context = await browser.newContext();
